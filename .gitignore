@@ -1,0 +1,39 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+venv/
+
+# Secrets and credentials (never commit these)
+.env
+.env.*
+!.env.example
+*.env
+.streamlit/secrets.toml
+secrets.toml
+secrets.json
+credentials.json
+*.pem
+*.key
+*.p12
+*.crt
+id_rsa*
+
+# Generated / large files
+vectorstore/
+*.index
+archive/
+data/
+
+# Editor / tool folders
+.vscode/
+.idea/
+.claude/
+.agents/
+.DS_Store
